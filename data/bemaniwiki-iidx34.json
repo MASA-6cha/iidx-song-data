@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-11-27T21:07:30+00:00",
+  "updated_at": "2026-11-29T20:25:39+00:00",
   "song_count": 58,
   "songs": [
     {
@@ -364,9 +364,9 @@
             "level": 10,
             "notes": 1322,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 10",
+            "raw_level": "[CN] 10",
             "raw_notes": "1322"
           },
           "A": {
@@ -395,9 +395,9 @@
             "level": 7,
             "notes": 764,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 7",
+            "raw_level": "[CN] 7",
             "raw_notes": "764"
           },
           "H": {
@@ -473,9 +473,9 @@
             "level": 9,
             "notes": 1109,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 9",
+            "raw_level": "[CN] 9",
             "raw_notes": "1109"
           },
           "A": {
@@ -1304,9 +1304,9 @@
             "level": 9,
             "notes": 1210,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 9",
+            "raw_level": "[CN] 9",
             "raw_notes": "1210"
           },
           "A": {
@@ -1344,9 +1344,9 @@
             "level": 9,
             "notes": 1229,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 9",
+            "raw_level": "[CN] 9",
             "raw_notes": "1229"
           },
           "A": {
@@ -3443,9 +3443,9 @@
             "level": 10,
             "notes": 1160,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 10",
+            "raw_level": "[CN] 10",
             "raw_notes": "1160"
           },
           "A": {
