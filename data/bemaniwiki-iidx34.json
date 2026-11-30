@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-11-29T20:25:39+00:00",
+  "updated_at": "2026-11-30T13:16:44+00:00",
   "song_count": 58,
   "songs": [
     {
@@ -375,9 +375,9 @@
             "notes": 1921,
             "flags": [
               "CN",
-              "BSS"
+              "MSS"
             ],
-            "raw_level": "[CN] [BSS] 12",
+            "raw_level": "[CN] [MSS] 12",
             "raw_notes": "1921"
           },
           "L": {
@@ -416,9 +416,9 @@
             "notes": 1864,
             "flags": [
               "CN",
-              "BSS"
+              "MSS"
             ],
-            "raw_level": "[CN] [BSS] 12",
+            "raw_level": "[CN] [MSS] 12",
             "raw_notes": "1864"
           },
           "L": {
@@ -688,10 +688,8 @@
             "exists": true,
             "level": 10,
             "notes": 1356,
-            "flags": [
-              "CN?"
-            ],
-            "raw_level": "[CN?] 10",
+            "flags": [],
+            "raw_level": "10",
             "raw_notes": "1356"
           },
           "A": {
@@ -1314,9 +1312,10 @@
             "level": 11,
             "notes": 1748,
             "flags": [
-              "CN"
+              "CN",
+              "BSS"
             ],
-            "raw_level": "[CN] 11",
+            "raw_level": "[CN] [BSS] 11",
             "raw_notes": "1748"
           },
           "L": {
@@ -3493,9 +3492,10 @@
             "level": 12,
             "notes": 1719,
             "flags": [
-              "CN"
+              "CN",
+              "MSS"
             ],
-            "raw_level": "[CN] 12",
+            "raw_level": "[CN] [MSS] 12",
             "raw_notes": "1719"
           },
           "L": {
