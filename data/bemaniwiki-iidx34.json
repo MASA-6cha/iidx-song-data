@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-11-30T13:16:44+00:00",
+  "updated_at": "2026-12-01T20:45:17+00:00",
   "song_count": 58,
   "songs": [
     {
@@ -129,8 +129,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:30",
+      "duration_seconds": 150,
       "movie": "copula TRANSPORT汎用",
       "layer": null,
       "charts": {
@@ -335,8 +335,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:18",
+      "duration_seconds": 138,
       "movie": "SPADA HARDCORE汎用",
       "layer": null,
       "charts": {
@@ -444,8 +444,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:24",
+      "duration_seconds": 144,
       "movie": "Lincle POPS汎用",
       "layer": null,
       "charts": {
@@ -662,8 +662,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:15",
+      "duration_seconds": 135,
       "movie": "CastHour CYBER汎用",
       "layer": null,
       "charts": {
@@ -1273,8 +1273,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:23",
+      "duration_seconds": 143,
       "movie": "HEROIC VERSE POPS汎用",
       "layer": null,
       "charts": {
@@ -1584,8 +1584,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:24",
+      "duration_seconds": 144,
       "movie": "BISTROVER METAL汎用",
       "layer": null,
       "charts": {
@@ -3413,8 +3413,8 @@
       "section": "BPL TEAM TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "1:53",
+      "duration_seconds": 113,
       "movie": "Sparkle Shower POPS汎用",
       "layer": null,
       "charts": {
@@ -3521,8 +3521,8 @@
       "section": "BPL TOURISM(2026/11/26配信)",
       "release_date": "2026-11-26",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:10",
+      "duration_seconds": 130,
       "movie": "CANNON BALLERS RACING汎用",
       "layer": null,
       "charts": {
