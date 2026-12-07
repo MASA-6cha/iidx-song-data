@@ -32,7 +32,7 @@
 34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,SP,A,True,12,1921,CN|MSS,138
 34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,SP,L,False,,,,138
 34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,DP,N,True,7,764,CN,138
-34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,DP,H,True,10,1318,CN?,138
+34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,DP,H,True,10,1318,CN,138
 34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,DP,A,True,12,1864,CN|MSS,138
 34,Beyond Illusion,Kaname,HAT CORE,200,listed,2026-11-26,DP,L,False,,,,138
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,SP,B,False,,,,144
@@ -40,8 +40,8 @@
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,SP,H,True,9,1109,CN,144
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,SP,A,True,11,1727,CN,144
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,SP,L,False,,,,144
-34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,N,True,5,678,CN?,144
-34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,H,True,9,1107,CN?,144
+34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,N,True,5,678,CN,144
+34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,H,True,9,1107,CN,144
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,A,True,11,1732,CN,144
 34,BlueNova,EmoCosine + DJ Genki,ANTHEM,185,listed,2026-11-26,DP,L,False,,,,144
 34,Citroforte,REMO-CON,HYPERTRANCE,175,listed,2026-09-16,SP,B,False,,,,121
@@ -112,7 +112,7 @@
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,SP,H,True,9,1210,CN,143
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,SP,A,True,11,1748,CN|BSS,143
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,SP,L,False,,,,143
-34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,DP,N,True,5,665,CN?,143
+34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,DP,N,True,5,665,CN,143
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,DP,H,True,9,1229,CN,143
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,DP,A,True,11,1771,CN,143
 34,FØURGE CROWN,xi,HARD RENASSIANCE,185,listed,2026-11-26,DP,L,False,,,,143
@@ -301,8 +301,8 @@
 34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,SP,H,True,10,1160,CN,113
 34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,SP,A,True,12,1757,CN,113
 34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,SP,L,False,,,,113
-34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,N,True,6,612,CN?,113
-34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,H,True,10,1170,CN?,113
+34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,N,True,6,612,CN,113
+34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,H,True,10,1170,CN,113
 34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,A,True,12,1719,CN|MSS,113
 34,WiTH,Juggernaut. + しーけー,GGWP,234,listed,2026-11-26,DP,L,False,,,,113
 34,Wide Awake,The 4th feat.TORIENA,HYPER THEME SONG,175,listed,2026-11-26,SP,B,True,2,210,,130
