@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-24T10:00:32+00:00",
+  "updated_at": "2026-12-24T18:40:03+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -5911,7 +5911,7 @@
       "title": "紫翠共鳴",
       "artist": "KE!JU & めめめ",
       "genre": "",
-      "bpm": null,
+      "bpm": "157",
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
@@ -5921,7 +5921,7 @@
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
-      "movie": "汎用",
+      "movie": "BISTROVER METAL汎用",
       "layer": null,
       "charts": {
         "SP": {
@@ -5934,11 +5934,13 @@
             "raw_notes": "-"
           },
           "N": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 7,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN"
+            ],
+            "raw_level": "[CN] 7",
             "raw_notes": ""
           },
           "H": {
