@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-22T09:58:32+00:00",
+  "updated_at": "2026-12-24T10:00:32+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -850,9 +850,9 @@
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
-      "group": "X-TRIBUTE",
-      "section": "2026/12/24配信",
-      "release_date": "2026-12-24",
+      "group": "未解禁",
+      "section": "",
+      "release_date": null,
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
@@ -5001,9 +5001,9 @@
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
-      "group": "X-TRIBUTE",
-      "section": "2026/12/24配信",
-      "release_date": "2026-12-24",
+      "group": "未解禁",
+      "section": "",
+      "release_date": null,
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
@@ -5200,18 +5200,18 @@
     {
       "title": "天鯨譚",
       "artist": "テヅカ x otoshi.b",
-      "genre": "",
+      "genre": "ABYSSAL REVERIE",
       "bpm": "215",
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
       "group": "X-TRIBUTE",
-      "section": "2026/12/24配信",
+      "section": "2026/12/24解禁",
       "release_date": "2026-12-24",
       "availability": "listed",
       "time": "2:00",
       "duration_seconds": 120,
-      "movie": "汎用",
+      "movie": "Lincle POPS汎用",
       "layer": null,
       "charts": {
         "SP": {
@@ -5224,28 +5224,28 @@
             "raw_notes": "-"
           },
           "N": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 4,
+            "notes": 375,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "4",
+            "raw_notes": "375"
           },
           "H": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 9,
+            "notes": 852,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "9",
+            "raw_notes": "852"
           },
           "A": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 11,
+            "notes": 1321,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "11",
+            "raw_notes": "1321"
           },
           "L": {
             "exists": false,
@@ -5258,28 +5258,28 @@
         },
         "DP": {
           "N": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 4,
+            "notes": 381,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "4",
+            "raw_notes": "381"
           },
           "H": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 9,
+            "notes": 880,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "9",
+            "raw_notes": "880"
           },
           "A": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 11,
+            "notes": 1334,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "11",
+            "raw_notes": "1334"
           },
           "L": {
             "exists": false,
@@ -5915,9 +5915,9 @@
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
-      "group": "X-TRIBUTE",
-      "section": "2026/12/24配信",
-      "release_date": "2026-12-24",
+      "group": "未解禁",
+      "section": "",
+      "release_date": null,
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
@@ -6111,7 +6111,7 @@
       "availability": "listed",
       "time": "1:59",
       "duration_seconds": 119,
-      "movie": "専用:はるお?",
+      "movie": "専用:はるお",
       "layer": null,
       "charts": {
         "SP": {
