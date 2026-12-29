@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-24T18:40:03+00:00",
+  "updated_at": "2026-12-29T10:41:37+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -4996,18 +4996,18 @@
     {
       "title": "刃図羅 -青庭流\"秘伝\"再構築-",
       "artist": "隣の庭は青い(庭師+Aoi)",
-      "genre": "",
-      "bpm": null,
+      "genre": "HIDDEN ARTS",
+      "bpm": "190",
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
-      "group": "未解禁",
-      "section": "",
-      "release_date": null,
+      "group": "X-TRIBUTE",
+      "section": "2026/12/29解禁",
+      "release_date": "2026-12-29",
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
-      "movie": "汎用",
+      "movie": "ZINRAI JAPANESQUE汎用",
       "layer": null,
       "charts": {
         "SP": {
@@ -5020,28 +5020,28 @@
             "raw_notes": "-"
           },
           "N": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 5,
+            "notes": 541,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "5",
+            "raw_notes": "541"
           },
           "H": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 9,
+            "notes": 1066,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "9",
+            "raw_notes": "1066"
           },
           "A": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 11,
+            "notes": 1556,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "11",
+            "raw_notes": "1556"
           },
           "L": {
             "exists": false,
@@ -5054,28 +5054,28 @@
         },
         "DP": {
           "N": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 5,
+            "notes": 543,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "5",
+            "raw_notes": "543"
           },
           "H": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 9,
+            "notes": 1089,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "9",
+            "raw_notes": "1089"
           },
           "A": {
-            "exists": null,
-            "level": null,
-            "notes": null,
+            "exists": true,
+            "level": 11,
+            "notes": 1541,
             "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "raw_level": "11",
+            "raw_notes": "1541"
           },
           "L": {
             "exists": false,
