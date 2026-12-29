@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-29T10:41:37+00:00",
+  "updated_at": "2026-12-29T19:52:47+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -845,18 +845,18 @@
     {
       "title": "Daisycutter -dj TAKA mix-",
       "artist": "remixed by dj TAKA",
-      "genre": "",
-      "bpm": null,
+      "genre": "SPEED CORE",
+      "bpm": "191",
       "series": 34,
       "series_name": "ZINRAI",
       "song_id": null,
-      "group": "未解禁",
-      "section": "",
-      "release_date": null,
+      "group": "X-TRIBUTE",
+      "section": "2026/12/29解禁",
+      "release_date": "2026-12-29",
       "availability": "listed",
       "time": null,
       "duration_seconds": null,
-      "movie": "汎用",
+      "movie": "CastHour CYBER汎用",
       "layer": null,
       "charts": {
         "SP": {
@@ -869,28 +869,35 @@
             "raw_notes": "-"
           },
           "N": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 5,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 5",
             "raw_notes": ""
           },
           "H": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 9,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 9",
             "raw_notes": ""
           },
           "A": {
-            "exists": null,
-            "level": null,
-            "notes": null,
-            "flags": [],
-            "raw_level": "",
-            "raw_notes": ""
+            "exists": true,
+            "level": 12,
+            "notes": 1610,
+            "flags": [
+              "CN",
+              "MSS"
+            ],
+            "raw_level": "[CN] [MSS] 12",
+            "raw_notes": "1610"
           },
           "L": {
             "exists": false,
@@ -903,27 +910,33 @@
         },
         "DP": {
           "N": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 5,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 5",
             "raw_notes": ""
           },
           "H": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 9,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 9",
             "raw_notes": ""
           },
           "A": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 12,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 12",
             "raw_notes": ""
           },
           "L": {
