@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-29T19:52:47+00:00",
+  "updated_at": "2026-12-30T10:29:14+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -871,22 +871,22 @@
           "N": {
             "exists": true,
             "level": 5,
-            "notes": null,
+            "notes": 470,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 5",
-            "raw_notes": ""
+            "raw_level": "[CN] 5",
+            "raw_notes": "470"
           },
           "H": {
             "exists": true,
             "level": 9,
-            "notes": null,
+            "notes": 858,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 9",
-            "raw_notes": ""
+            "raw_level": "[CN] 9",
+            "raw_notes": "858"
           },
           "A": {
             "exists": true,
@@ -912,32 +912,33 @@
           "N": {
             "exists": true,
             "level": 5,
-            "notes": null,
+            "notes": 496,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 5",
-            "raw_notes": ""
+            "raw_level": "[CN] 5",
+            "raw_notes": "496"
           },
           "H": {
             "exists": true,
             "level": 9,
-            "notes": null,
+            "notes": 888,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 9",
-            "raw_notes": ""
+            "raw_level": "[CN] 9",
+            "raw_notes": "888"
           },
           "A": {
             "exists": true,
             "level": 12,
-            "notes": null,
+            "notes": 1576,
             "flags": [
-              "CN?"
+              "CN",
+              "BSS"
             ],
-            "raw_level": "[CN?] 12",
-            "raw_notes": ""
+            "raw_level": "[CN] [BSS] 12",
+            "raw_notes": "1576"
           },
           "L": {
             "exists": false,
@@ -5965,11 +5966,13 @@
             "raw_notes": ""
           },
           "A": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 12,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 12",
             "raw_notes": ""
           },
           "L": {
@@ -5999,11 +6002,13 @@
             "raw_notes": ""
           },
           "A": {
-            "exists": null,
-            "level": null,
+            "exists": true,
+            "level": 12,
             "notes": null,
-            "flags": [],
-            "raw_level": "",
+            "flags": [
+              "CN?"
+            ],
+            "raw_level": "[CN?] 12",
             "raw_notes": ""
           },
           "L": {
