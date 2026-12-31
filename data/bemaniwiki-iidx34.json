@@ -5,7 +5,7 @@
     "url": "https://bemaniwiki.com/index.php?cmd=read&page=beatmania%20IIDX%2034%20ZINRAI%2F%E6%96%B0%E6%9B%B2%E3%83%AA%E3%82%B9%E3%83%88",
     "page": "beatmania IIDX 34 ZINRAI/新曲リスト"
   },
-  "updated_at": "2026-12-30T19:25:45+00:00",
+  "updated_at": "2026-12-31T19:46:19+00:00",
   "song_count": 62,
   "songs": [
     {
@@ -854,8 +854,8 @@
       "section": "2026/12/29解禁",
       "release_date": "2026-12-29",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "1:58",
+      "duration_seconds": 118,
       "movie": "CastHour CYBER汎用",
       "layer": null,
       "charts": {
@@ -884,9 +884,10 @@
             "level": 9,
             "notes": 858,
             "flags": [
-              "CN?"
+              "CN",
+              "MSS"
             ],
-            "raw_level": "[CN?] 9",
+            "raw_level": "[CN] [MSS] 9",
             "raw_notes": "858"
           },
           "A": {
@@ -915,9 +916,9 @@
             "level": 5,
             "notes": 496,
             "flags": [
-              "CN?"
+              "CN"
             ],
-            "raw_level": "[CN?] 5",
+            "raw_level": "[CN] 5",
             "raw_notes": "496"
           },
           "H": {
@@ -5021,8 +5022,8 @@
       "section": "2026/12/29解禁",
       "release_date": "2026-12-29",
       "availability": "listed",
-      "time": null,
-      "duration_seconds": null,
+      "time": "2:16",
+      "duration_seconds": 136,
       "movie": "ZINRAI JAPANESQUE汎用",
       "layer": null,
       "charts": {
